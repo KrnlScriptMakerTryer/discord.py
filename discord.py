@@ -2,7 +2,7 @@ import discord
 from discord.ext import commands
 
 # ---------- CONFIG ----------
-TOKEN = "YOUR_BOT_TOKEN_HERE"  # Replace with your bot token
+TOKEN = "MTQyOTMwMzQ5MzU0OTc1MjM5MA.GqkPW0.9yrD5gNQsB1FuQSi2Dn7WZDFZLkO4L3JD-kBdI"  # Replace with your bot token
 COMMAND_PREFIX = "!"
 BANNED_WORDS = ["nword", "nigga", "nigger"]  # Add more banned words
 # -----------------------------
